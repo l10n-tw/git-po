@@ -120,3 +120,5 @@ jobs:
           message: >-
             ✅ git-po-helper checks passed for `${{ steps.setup-tips.outputs.head }}`.
             [View run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}).
+
+# Temporary PR fixture for the sticky comment integration test.
